@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/SnackTrekService" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/SnackTrekService" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="GetUser">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Address1" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Address2" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="City" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Email" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ID" type="xs:int" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Province" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Surname" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserType" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetUser" nillable="true" type="tns:GetUser" />
+  <xs:complexType name="GetProduct">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="IsActive" type="xs:boolean" />
+      <xs:element minOccurs="0" name="NumberOfReviews" type="xs:int" />
+      <xs:element minOccurs="0" name="category" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="categoryid" type="xs:int" />
+      <xs:element minOccurs="0" name="description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="id" type="xs:int" />
+      <xs:element minOccurs="0" name="ingredients" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="price" type="xs:decimal" />
+      <xs:element minOccurs="0" name="quantity" type="xs:int" />
+      <xs:element minOccurs="0" name="status" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="url" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetProduct" nillable="true" type="tns:GetProduct" />
+  <xs:complexType name="GetCart">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="id" type="xs:int" />
+      <xs:element minOccurs="0" name="user_id" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetCart" nillable="true" type="tns:GetCart" />
+  <xs:complexType name="GetCartItem">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="IsActive" type="xs:boolean" />
+      <xs:element minOccurs="0" name="cart_id" type="xs:int" />
+      <xs:element minOccurs="0" name="product_id" type="xs:int" />
+      <xs:element minOccurs="0" name="quantity" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetCartItem" nillable="true" type="tns:GetCartItem" />
+  <xs:complexType name="ArrayOfGetCategory">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GetCategory" nillable="true" type="tns:GetCategory" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGetCategory" nillable="true" type="tns:ArrayOfGetCategory" />
+  <xs:complexType name="GetCategory">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="id" type="xs:int" />
+      <xs:element minOccurs="0" name="name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="url" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetCategory" nillable="true" type="tns:GetCategory" />
+  <xs:complexType name="ArrayOfGetProduct">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GetProduct" nillable="true" type="tns:GetProduct" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGetProduct" nillable="true" type="tns:ArrayOfGetProduct" />
+  <xs:complexType name="ArrayOfGetCart">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GetCart" nillable="true" type="tns:GetCart" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGetCart" nillable="true" type="tns:ArrayOfGetCart" />
+  <xs:complexType name="GetOrder">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="createdat" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="orderid" type="xs:int" />
+      <xs:element minOccurs="0" name="status" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="totalamount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="userid" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetOrder" nillable="true" type="tns:GetOrder" />
+  <xs:complexType name="GetPayment">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Amount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CreatedAt" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="orderid" type="xs:int" />
+      <xs:element minOccurs="0" name="paymentid" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetPayment" nillable="true" type="tns:GetPayment" />
+  <xs:complexType name="GetInvoice">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="billingaddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="discountamount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="invoicedate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="invoiceid" type="xs:int" />
+      <xs:element minOccurs="0" name="paymentdate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="paymentmethod" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="taxamount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="totalamount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="userid" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetInvoice" nillable="true" type="tns:GetInvoice" />
+  <xs:complexType name="ArrayOfGetCartItem">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GetCartItem" nillable="true" type="tns:GetCartItem" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGetCartItem" nillable="true" type="tns:ArrayOfGetCartItem" />
+  <xs:complexType name="ArrayOfGetInvoice">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GetInvoice" nillable="true" type="tns:GetInvoice" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGetInvoice" nillable="true" type="tns:ArrayOfGetInvoice" />
+  <xs:complexType name="ArrayOfGetReview">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GetReview" nillable="true" type="tns:GetReview" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGetReview" nillable="true" type="tns:ArrayOfGetReview" />
+  <xs:complexType name="GetReview">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Comment" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Date" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Rating" type="xs:int" />
+      <xs:element minOccurs="0" name="UserEmail" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Username" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GetReview" nillable="true" type="tns:GetReview" />
+</xs:schema>

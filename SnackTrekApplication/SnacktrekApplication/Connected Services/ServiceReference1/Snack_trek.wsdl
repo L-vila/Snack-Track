@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="Snack_trek" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:59513/SnackTrek.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:59513/SnackTrek.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:59513/SnackTrek.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Snack_trek_database" />
+      <xsd:import schemaLocation="http://localhost:59513/SnackTrek.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/SnackTrekService" />
+      <xsd:import schemaLocation="http://localhost:59513/SnackTrek.svc?xsd=xsd4" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ISnack_trek_Register_InputMessage">
+    <wsdl:part name="parameters" element="tns:Register" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_Register_OutputMessage">
+    <wsdl:part name="parameters" element="tns:RegisterResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_Login_InputMessage">
+    <wsdl:part name="parameters" element="tns:Login" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_Login_OutputMessage">
+    <wsdl:part name="parameters" element="tns:LoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetUser" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetProductn_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetProductn" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetProductn_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetProductnResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetProdCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetProdCategory" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetProdCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetProdCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetProduct" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_Get_Cart_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_Cart" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_Get_Cart_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_CartResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_Get_CartItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_CartItem" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_Get_CartItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_CartItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddProduct" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetCategories_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCategories" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetCategories_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCategoriesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetProducts_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetProducts" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetProducts_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetProductsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetAllCarts_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllCarts" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetAllCarts_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllCartsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddPayment_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddPayment" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddPayment_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddPaymentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddOrderItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddOrderItem" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddOrderItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddOrderItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrder" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetPayment_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPayment" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetPayment_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetInvoice_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoice" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetInvoice_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoiceResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddOrder_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddOrder" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddOrder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddOrderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetCartItems_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCartItems" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetCartItems_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCartItemsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetInvoices_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoices" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetInvoices_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetInvoicesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddReview_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddReview" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddReview_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddReviewResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_DeactivateCartItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeactivateCartItem" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_DeactivateCartItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeactivateCartItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_ActivateCartItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:ActivateCartItem" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_ActivateCartItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ActivateCartItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_Searchforproduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:Searchforproduct" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_Searchforproduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SearchforproductResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetReviews_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetReviews" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetReviews_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetReviewsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetReview_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetReview" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_GetReview_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetReviewResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_UpdateQuantity_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateQuantity" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_UpdateQuantity_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateQuantityResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddCartItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddCartItem" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_AddCartItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddCartItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_CreateCart_InputMessage">
+    <wsdl:part name="parameters" element="tns:CreateCart" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_CreateCart_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CreateCartResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_CreateInvoice_InputMessage">
+    <wsdl:part name="parameters" element="tns:CreateInvoice" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_CreateInvoice_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CreateInvoiceResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_EditProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:EditProduct" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_EditProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EditProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_DeleteProduct_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteProduct" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_DeleteProduct_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteProductResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_EditReview_InputMessage">
+    <wsdl:part name="parameters" element="tns:EditReview" />
+  </wsdl:message>
+  <wsdl:message name="ISnack_trek_EditReview_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EditReviewResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ISnack_trek">
+    <wsdl:operation name="Register">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/Register" message="tns:ISnack_trek_Register_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/RegisterResponse" message="tns:ISnack_trek_Register_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Login">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/Login" message="tns:ISnack_trek_Login_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/LoginResponse" message="tns:ISnack_trek_Login_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetUser" message="tns:ISnack_trek_GetUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetUserResponse" message="tns:ISnack_trek_GetUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetProductn">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetProductn" message="tns:ISnack_trek_GetProductn_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetProductnResponse" message="tns:ISnack_trek_GetProductn_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetProdCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetProdCategory" message="tns:ISnack_trek_GetProdCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetProdCategoryResponse" message="tns:ISnack_trek_GetProdCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetProduct" message="tns:ISnack_trek_GetProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetProductResponse" message="tns:ISnack_trek_GetProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_Cart">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/Get_Cart" message="tns:ISnack_trek_Get_Cart_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/Get_CartResponse" message="tns:ISnack_trek_Get_Cart_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_CartItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/Get_CartItem" message="tns:ISnack_trek_Get_CartItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/Get_CartItemResponse" message="tns:ISnack_trek_Get_CartItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/AddProduct" message="tns:ISnack_trek_AddProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/AddProductResponse" message="tns:ISnack_trek_AddProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCategories">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetCategories" message="tns:ISnack_trek_GetCategories_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetCategoriesResponse" message="tns:ISnack_trek_GetCategories_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetProducts">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetProducts" message="tns:ISnack_trek_GetProducts_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetProductsResponse" message="tns:ISnack_trek_GetProducts_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllCarts">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetAllCarts" message="tns:ISnack_trek_GetAllCarts_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetAllCartsResponse" message="tns:ISnack_trek_GetAllCarts_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddPayment">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/AddPayment" message="tns:ISnack_trek_AddPayment_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/AddPaymentResponse" message="tns:ISnack_trek_AddPayment_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddOrderItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/AddOrderItem" message="tns:ISnack_trek_AddOrderItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/AddOrderItemResponse" message="tns:ISnack_trek_AddOrderItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetOrder" message="tns:ISnack_trek_GetOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetOrderResponse" message="tns:ISnack_trek_GetOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPayment">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetPayment" message="tns:ISnack_trek_GetPayment_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetPaymentResponse" message="tns:ISnack_trek_GetPayment_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoice">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetInvoice" message="tns:ISnack_trek_GetInvoice_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetInvoiceResponse" message="tns:ISnack_trek_GetInvoice_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddOrder">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/AddOrder" message="tns:ISnack_trek_AddOrder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/AddOrderResponse" message="tns:ISnack_trek_AddOrder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCartItems">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetCartItems" message="tns:ISnack_trek_GetCartItems_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetCartItemsResponse" message="tns:ISnack_trek_GetCartItems_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoices">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetInvoices" message="tns:ISnack_trek_GetInvoices_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetInvoicesResponse" message="tns:ISnack_trek_GetInvoices_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddReview">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/AddReview" message="tns:ISnack_trek_AddReview_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/AddReviewResponse" message="tns:ISnack_trek_AddReview_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeactivateCartItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/DeactivateCartItem" message="tns:ISnack_trek_DeactivateCartItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/DeactivateCartItemResponse" message="tns:ISnack_trek_DeactivateCartItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ActivateCartItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/ActivateCartItem" message="tns:ISnack_trek_ActivateCartItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/ActivateCartItemResponse" message="tns:ISnack_trek_ActivateCartItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Searchforproduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/Searchforproduct" message="tns:ISnack_trek_Searchforproduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/SearchforproductResponse" message="tns:ISnack_trek_Searchforproduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetReviews">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetReviews" message="tns:ISnack_trek_GetReviews_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetReviewsResponse" message="tns:ISnack_trek_GetReviews_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetReview">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/GetReview" message="tns:ISnack_trek_GetReview_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/GetReviewResponse" message="tns:ISnack_trek_GetReview_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateQuantity">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/UpdateQuantity" message="tns:ISnack_trek_UpdateQuantity_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/UpdateQuantityResponse" message="tns:ISnack_trek_UpdateQuantity_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddCartItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/AddCartItem" message="tns:ISnack_trek_AddCartItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/AddCartItemResponse" message="tns:ISnack_trek_AddCartItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateCart">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/CreateCart" message="tns:ISnack_trek_CreateCart_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/CreateCartResponse" message="tns:ISnack_trek_CreateCart_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateInvoice">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/CreateInvoice" message="tns:ISnack_trek_CreateInvoice_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/CreateInvoiceResponse" message="tns:ISnack_trek_CreateInvoice_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EditProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/EditProduct" message="tns:ISnack_trek_EditProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/EditProductResponse" message="tns:ISnack_trek_EditProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteProduct">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/DeleteProduct" message="tns:ISnack_trek_DeleteProduct_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/DeleteProductResponse" message="tns:ISnack_trek_DeleteProduct_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EditReview">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISnack_trek/EditReview" message="tns:ISnack_trek_EditReview_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISnack_trek/EditReviewResponse" message="tns:ISnack_trek_EditReview_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_ISnack_trek" type="tns:ISnack_trek">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Register">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/Register" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Login">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/Login" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUser">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetProductn">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetProductn" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetProdCategory">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetProdCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetProduct">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_Cart">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/Get_Cart" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_CartItem">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/Get_CartItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddProduct">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/AddProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCategories">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetCategories" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetProducts">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetProducts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllCarts">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetAllCarts" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddPayment">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/AddPayment" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddOrderItem">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/AddOrderItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOrder">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPayment">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetPayment" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoice">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetInvoice" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddOrder">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/AddOrder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCartItems">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetCartItems" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetInvoices">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetInvoices" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddReview">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/AddReview" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeactivateCartItem">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/DeactivateCartItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActivateCartItem">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/ActivateCartItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Searchforproduct">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/Searchforproduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetReviews">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetReviews" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetReview">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/GetReview" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateQuantity">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/UpdateQuantity" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddCartItem">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/AddCartItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateCart">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/CreateCart" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateInvoice">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/CreateInvoice" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EditProduct">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/EditProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteProduct">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/DeleteProduct" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EditReview">
+      <soap:operation soapAction="http://tempuri.org/ISnack_trek/EditReview" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Snack_trek">
+    <wsdl:port name="BasicHttpBinding_ISnack_trek" binding="tns:BasicHttpBinding_ISnack_trek">
+      <soap:address location="http://localhost:59513/SnackTrek.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

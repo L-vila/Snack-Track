@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="40848595-2624-4935-8c69-9c53bcde1760" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:59513/SnackTrek.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="SnackTrek.xsd" MetadataType="Schema" ID="73e0588a-fd7d-4740-969d-1282ddca78d9" SourceId="1" SourceUrl="http://localhost:59513/SnackTrek.svc?xsd=xsd3" />
+    <MetadataFile FileName="SnackTrek1.xsd" MetadataType="Schema" ID="f2caa06b-4690-42d0-a54b-bb6cfca5377e" SourceId="1" SourceUrl="http://localhost:59513/SnackTrek.svc?xsd=xsd2" />
+    <MetadataFile FileName="SnackTrek2.xsd" MetadataType="Schema" ID="5cc554db-1ce7-495c-a9fe-9cec68960344" SourceId="1" SourceUrl="http://localhost:59513/SnackTrek.svc?xsd=xsd1" />
+    <MetadataFile FileName="Snack_trek.wsdl" MetadataType="Wsdl" ID="c12805b9-2ecc-481f-b4a9-c6fdf602245b" SourceId="1" SourceUrl="http://localhost:59513/SnackTrek.svc?wsdl" />
+    <MetadataFile FileName="SnackTrek.disco" MetadataType="Disco" ID="48677fe1-15de-4d2b-a43b-a3bdfa671b3a" SourceId="1" SourceUrl="http://localhost:59513/SnackTrek.svc?disco" />
+    <MetadataFile FileName="SnackTrek3.xsd" MetadataType="Schema" ID="0e48173b-6d2b-47b5-97b5-9815cc9e0cd0" SourceId="1" SourceUrl="http://localhost:59513/SnackTrek.svc?xsd=xsd0" />
+    <MetadataFile FileName="SnackTrek4.xsd" MetadataType="Schema" ID="5100e89c-8eb1-46cf-9f88-c913bb8d2b79" SourceId="1" SourceUrl="http://localhost:59513/SnackTrek.svc?xsd=xsd4" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
